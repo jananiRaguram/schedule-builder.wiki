@@ -3,8 +3,7 @@
 The Course Scheduler allows users to easily add and remove courses to create a visual representation of what their week looks like. 
 
 # **Accessing the Scheduler** 
-
-The scheduler can be accessed at the URL http://34.130.154.243/ 
+The scheduler is currently inaccessible through a website.
 
 # **Using the Scheduler**
 
